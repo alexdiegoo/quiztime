@@ -1,0 +1,42 @@
+meta {
+  name: Create Quiz
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{endpoint}}/quizz
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "title": "My Quizz",
+    "description": "My first quizz",
+    "questions": [
+      {
+        "question": "How much 1 + 1?",
+        "options": [
+          {
+            "value": "2",
+            "isCorrect": true
+          },
+          {
+            "value": "5"
+          },
+          {
+            "value": "10"
+          },
+          {
+            "value": "25"
+          }
+        ]
+      }
+    ]
+  }
+}
+
+settings {
+  encodeUrl: true
+}

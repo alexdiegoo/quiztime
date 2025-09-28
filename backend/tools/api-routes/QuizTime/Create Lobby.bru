@@ -1,0 +1,21 @@
+meta {
+  name: Create Lobby
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{endpoint}}/lobby
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "quizzId": "cmg376kxp00001camhggpyw95"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

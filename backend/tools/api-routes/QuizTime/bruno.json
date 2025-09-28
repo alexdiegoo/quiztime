@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "QuizTime",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
